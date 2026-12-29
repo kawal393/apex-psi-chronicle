@@ -1,0 +1,23 @@
+name: chronicle
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  chronicle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: node chronicle.mjs
+      - name: Commit seals
+        run: |
+          git config user.name "apex-chronicle"
+          git config user.email "chronicle@apex-infrastructure.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "chronicle: scheduled seal run"
+          git push
