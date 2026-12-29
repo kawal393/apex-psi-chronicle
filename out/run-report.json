@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-29T07:53:35.238Z",
+  "ran_at": "2026-12-29T19:56:30.717Z",
   "observations": [
     {
       "name": "openai-terms-of-use",
@@ -8,14 +8,12 @@
       "http_status": 200,
       "text_sha256": "f8921c3260151bb0bb53ab0834c3a068ac38567e2c06a4b6d4469bf714275873",
       "text_chars": 23443,
-      "changed": true,
+      "changed": false,
       "diff": {
-        "first_sight": true,
-        "lines_added": null,
-        "lines_removed": null
-      },
-      "receipt_id": "APEX-NTR-2062C7E773E19573",
-      "sealed": true
+        "first_sight": false,
+        "lines_added": 0,
+        "lines_removed": 0
+      }
     },
     {
       "name": "anthropic-privacy-policy",
@@ -24,14 +22,12 @@
       "http_status": 200,
       "text_sha256": "f2c7daaa79d1be4f5dc6db8da691c6efb5e4abb923af673a9d4c729d52f3f77b",
       "text_chars": 41865,
-      "changed": true,
+      "changed": false,
       "diff": {
-        "first_sight": true,
-        "lines_added": null,
-        "lines_removed": null
-      },
-      "receipt_id": "APEX-NTR-0F9A34E8A099DA5D",
-      "sealed": true
+        "first_sight": false,
+        "lines_added": 0,
+        "lines_removed": 0
+      }
     },
     {
       "name": "google-privacy-policy",
@@ -40,29 +36,27 @@
       "http_status": 200,
       "text_sha256": "d1a89d0f146238fc83d188e2a0049b1e86d811a1cce830f7cd22fe674737a0b8",
       "text_chars": 47,
-      "changed": true,
+      "changed": false,
       "diff": {
-        "first_sight": true,
-        "lines_added": null,
-        "lines_removed": null
-      },
-      "receipt_id": "APEX-NTR-FBD1BCCC48207BBC",
-      "sealed": true
+        "first_sight": false,
+        "lines_added": 0,
+        "lines_removed": 0
+      }
     },
     {
       "name": "microsoft-privacy-statement",
       "url": "https://www.microsoft.com/en-us/privacystatement",
       "kind": "privacy",
       "http_status": 200,
-      "text_sha256": "2a9353c862fcc16b9efc8bd9359e4230d4bc92d5f11f61a203ad77848c04c0fa",
+      "text_sha256": "ebdc02c6b44bde6ea04c79aa0b3e45578d0e21b0bc3d17bd7c1057f3019dd450",
       "text_chars": 212412,
       "changed": true,
       "diff": {
-        "first_sight": true,
-        "lines_added": null,
-        "lines_removed": null
+        "first_sight": false,
+        "lines_added": 1,
+        "lines_removed": 1
       },
-      "receipt_id": "APEX-NTR-52FEF66B63999DCE",
+      "receipt_id": "APEX-NTR-ECC112964DB50DC9",
       "sealed": true
     }
   ]
