@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-30T06:21:14.550Z",
+  "ran_at": "2026-12-30T19:29:42.868Z",
   "observations": [
     {
       "name": "openai-terms-of-use",
@@ -48,7 +48,7 @@
       "url": "https://www.microsoft.com/en-us/privacystatement",
       "kind": "privacy",
       "http_status": 200,
-      "text_sha256": "03e6c0c19ff7ddc4d720965ab3221c0ed5e034eba77fefa997343bf6634797d4",
+      "text_sha256": "c80ff5c7e3f3c4cdd84e2d38b27a29844a8702d317c0257b2ddaab6725e0b25c",
       "text_chars": 212412,
       "changed": true,
       "diff": {
@@ -56,7 +56,7 @@
         "lines_added": 1,
         "lines_removed": 1
       },
-      "receipt_id": "APEX-NTR-0A46B99E1FB21C99",
+      "receipt_id": "APEX-NTR-1B9B6C0457A64114",
       "sealed": true
     }
   ]
