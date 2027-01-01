@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-31T19:48:52.249Z",
+  "ran_at": "2027-01-01T06:51:04.447Z",
   "observations": [
     {
       "name": "openai-terms-of-use",
@@ -20,14 +20,16 @@
       "url": "https://www.anthropic.com/legal/privacy",
       "kind": "privacy",
       "http_status": 200,
-      "text_sha256": "f2c7daaa79d1be4f5dc6db8da691c6efb5e4abb923af673a9d4c729d52f3f77b",
+      "text_sha256": "830a8ba8b3706e964121a1bfdbef20c35ba91cbd820ac3ebcab61f3ea0f2e450",
       "text_chars": 41865,
-      "changed": false,
+      "changed": true,
       "diff": {
         "first_sight": false,
-        "lines_added": 0,
-        "lines_removed": 0
-      }
+        "lines_added": 1,
+        "lines_removed": 1
+      },
+      "receipt_id": "APEX-NTR-7BBDA1E2C78DA168",
+      "sealed": true
     },
     {
       "name": "google-privacy-policy",
@@ -48,7 +50,7 @@
       "url": "https://www.microsoft.com/en-us/privacystatement",
       "kind": "privacy",
       "http_status": 200,
-      "text_sha256": "79410ec8e62cbd819cb1b23d2cb8c1a252942c18d1641a781ed0c3228f395cb7",
+      "text_sha256": "a38f8a24649f18eaab458026e75708cb91887837fde0c0f833da41638d852c41",
       "text_chars": 212412,
       "changed": true,
       "diff": {
@@ -56,7 +58,7 @@
         "lines_added": 1,
         "lines_removed": 1
       },
-      "receipt_id": "APEX-NTR-E0F8375DE183B9C2",
+      "receipt_id": "APEX-NTR-8E823053AC868A49",
       "sealed": true
     }
   ]

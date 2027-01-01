@@ -5,9 +5,9 @@
     "at": "2026-12-29T07:53:35.399Z"
   },
   "anthropic-privacy-policy": {
-    "text_sha256": "f2c7daaa79d1be4f5dc6db8da691c6efb5e4abb923af673a9d4c729d52f3f77b",
-    "receipt_id": "APEX-NTR-0F9A34E8A099DA5D",
-    "at": "2026-12-29T07:53:39.428Z"
+    "text_sha256": "830a8ba8b3706e964121a1bfdbef20c35ba91cbd820ac3ebcab61f3ea0f2e450",
+    "receipt_id": "APEX-NTR-7BBDA1E2C78DA168",
+    "at": "2027-01-01T06:51:04.960Z"
   },
   "google-privacy-policy": {
     "text_sha256": "d1a89d0f146238fc83d188e2a0049b1e86d811a1cce830f7cd22fe674737a0b8",
@@ -15,8 +15,8 @@
     "at": "2026-12-29T07:53:42.224Z"
   },
   "microsoft-privacy-statement": {
-    "text_sha256": "79410ec8e62cbd819cb1b23d2cb8c1a252942c18d1641a781ed0c3228f395cb7",
-    "receipt_id": "APEX-NTR-E0F8375DE183B9C2",
-    "at": "2026-12-31T19:48:53.158Z"
+    "text_sha256": "a38f8a24649f18eaab458026e75708cb91887837fde0c0f833da41638d852c41",
+    "receipt_id": "APEX-NTR-8E823053AC868A49",
+    "at": "2027-01-01T06:51:09.434Z"
   }
 }
